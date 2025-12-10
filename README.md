@@ -1,2 +1,3 @@
-# Herb45-Diversity-
+# Herb45-Diversity
 This dataset contains a total of 45 types of Chinese herbs, with a total of 10,000 images.
+The categories include: ['White Poria', 'White Peony', 'Atractylodes', 'Dandelion', 'Licorice', 'Gardenia', 'Codonopsis', 'Peach Kernel', 'Peeled Peach Kernel', 'Kochia Seed', 'Moutan Bark', 'Cordyceps', 'Eucommia', 'Angelica', 'Apricot Kernel', 'Polygonum Multiflorum', 'Polygonatum', 'Spatholobus', 'Goji Berry', 'Lotus Stamen', 'Lotus Seed', 'Ophiopogon', 'Akebia', 'Polygonum', 'Cistanche', 'Ginseng', 'Black Plum', 'Raspberry', 'Trichosanthes Peel', 'Cinnamon', 'Cornus', 'Chinese Yam', 'Sour Jujube Seed', 'Mulberry Bark', 'Hawthorn', 'Gastrodia', 'Prepared Rehmannia', 'Fennel', 'Alisma', 'Bamboo Shavings', 'Fritillaria', 'Chuanxiong', 'Scrophularia', 'Yizhi Ren'].
